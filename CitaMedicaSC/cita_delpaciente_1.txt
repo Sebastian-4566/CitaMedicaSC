@@ -1,0 +1,11 @@
+=== REGISTRO DE CITA MEDICA ===
+Paciente: María Elena 
+
+Especialidad: Dermatología
+
+Fecha: 29/06/2026 
+
+Síntomas: Alergia 
+
+===============================
+

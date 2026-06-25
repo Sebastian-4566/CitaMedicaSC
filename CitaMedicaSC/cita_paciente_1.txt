@@ -1,0 +1,7 @@
+=== REGISTRO DE CITA MEDICA ===
+Paciente: Sofia Mendoza Gutierrez
+Especialidad: Pediatria
+Fecha: 25/06/2026 10:15 AM
+Sintomas: Control de rutina y revision de vacunas.
+===============================
+

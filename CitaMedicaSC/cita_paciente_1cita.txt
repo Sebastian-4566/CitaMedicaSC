@@ -1,0 +1,14 @@
+=== REGISTRO DE CITA MEDICA ===
+Paciente: Sofia Mendoza Gutierrez
+
+
+Especialidad: Pediatría
+
+
+Fecha: 25/06/2026 
+Hora: 10:15 AM
+
+
+Síntomas: Control de rutina
+===============================
+

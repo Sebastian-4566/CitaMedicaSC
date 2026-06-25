@@ -1,0 +1,4 @@
+=== REGISTRO DE CITA MEDICA ===
+Paciente: Sebastian Caiza. Especialidad: Computacion. Fecha: 24/06/2026. Sintomas: Ninguno.
+===============================
+
